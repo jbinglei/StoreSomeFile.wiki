@@ -1,20 +1,4 @@
-## Store Some URL
-
----
-
-### 定时任务
-
-|内容|链接|
-|---|---|
-|SpringBoot定时任务说明（Scheduled）|http://blog.csdn.net/loongshawn/article/details/50663393|
-|java定时任务接口ScheduledExecutorService|https://www.cnblogs.com/chenmo-xpw/p/5555931.html|
-|java实现定时任务的三种方法（thread 、Timer、ScheduledExecutorService）|http://blog.csdn.net/haorengoodman/article/details/23281343/|
-
-### 抽象类和接口
-
-|内容|链接|
-|---|---|
-|Java抽象类与接口的区别|http://www.importnew.com/12399.html|
-|模板方法（设计模式）|http://blog.csdn.net/eson_15/article/details/51323902  http://blog.csdn.net/zhangliangzi/article/details/51475133|
-
+### [定时任务](https://github.com/jbinglei/StoreSomeFile/wiki/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1)
+### [抽象类和接口](https://github.com/jbinglei/StoreSomeFile/wiki/%E6%8A%BD%E8%B1%A1%E7%B1%BB%E5%92%8C%E6%8E%A5%E5%8F%A3)
+### [JSON.parseObject 和 JSON.toJSONString](https://github.com/jbinglei/StoreSomeFile/wiki/JSON.parseObject-%E5%92%8C-JSON.toJSONString)
 
