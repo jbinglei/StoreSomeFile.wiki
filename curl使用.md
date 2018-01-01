@@ -12,6 +12,23 @@
 ```
 curl example.com/form.cgi?data=xxx
 ```
-
-
-http://www.ruanyifeng.com/blog/2011/09/curl.html
+- POST方法必须把数据和网址分开，使用--data参数：
+```
+curl -X POST --data "data=xxx" example.com/form.cgi
+```
+- -X支持其他动词,如：
+```
+curl -X DELETE www.example.com
+```
+### 3、上传文件
+```
+curl --form upload=@localfilename --form press=OK [URL]
+```
+### 4、增加头信息：使用--header参数
+```
+curl --header "Content-Type:application/json" http://example.com
+```
+### 5、HTTP认证：使用--user参数
+```
+curl --user name:password example.com
+```
