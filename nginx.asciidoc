@@ -1,10 +1,10 @@
-# nginx简易教程
 ## 1、安装
 ```
 sudo apt-get update
 sudo apt-get install nginx
 nginx -v
 ```
+
 #### Ubuntu安装之后的文件结构大致为：
 - 所有的配置文件都在/etc/nginx下，并且每个虚拟主机已经安排在了/etc/nginx/sites-available下
 - 程序文件在/usr/sbin/nginx
