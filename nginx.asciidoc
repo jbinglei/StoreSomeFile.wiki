@@ -15,6 +15,7 @@ nginx -v
 
 ## 2、使用
 - 启动：/etc/init.d/nginx start
+- 停止：/etc/init.d/nginx stop
 
 
 ```
