@@ -11,6 +11,7 @@ nginx -v
 - 日志放在了/var/log/nginx中
 - 并已经在/etc/init.d/下创建了启动脚本nginx
 - 默认的虚拟主机的目录设置在了/var/www/nginx-default (有的版本 默认的虚拟主机的目录设置在了/var/www, 请参考/etc/nginx/sites-available里的配置)
+
 #### ubuntu 14.04默认安装1.4.6版本
 
 ## 2、使用
