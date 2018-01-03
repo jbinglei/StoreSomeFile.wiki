@@ -17,3 +17,8 @@ OK
 redis> get foo
 "bar"
 ```
+
+## 2、使用
+```
+http://www.runoob.com/redis/redis-tutorial.html
+```
