@@ -4,3 +4,4 @@
 ### [数据库连接池配置](https://github.com/jbinglei/StoreSomeFile/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E8%BF%9E%E6%8E%A5%E6%B1%A0%E9%85%8D%E7%BD%AE)
 ### [curl命令行工具](https://github.com/jbinglei/StoreSomeFile/wiki/curl%E4%BD%BF%E7%94%A8)
 ### [nginx](https://github.com/jbinglei/StoreSomeFile/wiki/nginx)
+### [redis](https://github.com/jbinglei/StoreSomeFile/wiki/Redis-%E5%AD%A6%E4%B9%A0)
