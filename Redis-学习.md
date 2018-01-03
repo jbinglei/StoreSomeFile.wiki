@@ -6,4 +6,4 @@ $ tar xzf redis-4.0.6.tar.gz
 $ cd redis-4.0.6
 $ make
 ```
-#### 需要提前安装好`make`和gcc工具
+#### 需要提前安装好`make`和`gcc`工具
