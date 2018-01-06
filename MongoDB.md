@@ -16,4 +16,4 @@ mongo（进入）
 - db.dropDatabase() 删除当前数据
 - db.stats() 查看当前数据的状态
 
-![MongoDB结构](https://github.com/jbinglei/StoreSomeFile/master/MongoDB结构.jpg)
+![MongoDB结构](https://github.com/jbinglei/StoreSomeFile/blob/master/MongoDB%E7%BB%93%E6%9E%84.jpg)
