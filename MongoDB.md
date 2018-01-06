@@ -15,3 +15,4 @@ mongo（进入）
 - show dbs，只会显示有数据的库，没有数据的库，是不会显示的
 - db.dropDatabase() 删除当前数据
 - db.stats() 查看当前数据的状态
+![MongoDB结构](https://github.com/jbinglei/StoreSomeFile/MongoDB结构.jpg)
