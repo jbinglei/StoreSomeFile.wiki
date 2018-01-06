@@ -10,3 +10,8 @@ mongod --dbpath=/usr1/file/mongodb/data/ --fork --logpath=/usr1/file/mongodb/log
 mongo（进入）
 ```
 ## 2、使用
+- db 查看当前所在数据库的名字
+- use+数据库名 表示切换或是创建数据库
+- show dbs，只会显示有数据的库，没有数据的库，是不会显示的
+- db.dropDatabase() 删除当前数据
+- db.stats() 查看当前数据的状态
