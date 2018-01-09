@@ -6,3 +6,4 @@
 ### 6、[nginx](https://github.com/jbinglei/StoreSomeFile/wiki/nginx)
 ### 7、[redis](https://github.com/jbinglei/StoreSomeFile/wiki/Redis)
 ### 8、[MongoDB](https://github.com/jbinglei/StoreSomeFile/wiki/MongoDB)
+### 9、[RabbitMQ](https://github.com/jbinglei/StoreSomeFile/wiki/RabbitMQ)
