@@ -15,3 +15,48 @@
     sudo apt-get install rabbitmq-server
 #### 其他版本，建议参考官网：
     http://www.rabbitmq.com/install-debian.html
+#### 验证
+    ps -ef|grep rabbit
+    rabbitmqctl status
+
+## 3、命令
+
+#### 应用管理
+
+    rabbitmqctl status //显示RabbitMQ中间件的所有信息
+    rabbitmqctl stop //停止RabbitMQ应用，关闭节点
+    rabbitmqctl stop_app //停止RabbitMQ应用
+    rabbitmqctl start_app //启动RabbitMQ应用
+    rabbitmqctl restart //重置RabbitMQ节点
+    rabbitmqctl force_restart //强制重置RabbitMQ节点
+
+#### 用户管理
+
+    rabbitmqctl add_user username password //添加用户
+    rabbitmqctl delete_user username //删除用户
+    rabbitmqctl change_password username newpassword //修改密码
+    rabbitmqctl list_users //列出所有用户
+
+#### 权限控制管理
+
+    rabbitmqctl add_vhost vhostpath //创建虚拟主机
+    rabbitmqctl delete_vhost vhostpath //删除虚拟主机
+    rabbitmqctl list_vhosts //列出所有虚拟主机
+    rabbitmqctl set_permissions [-p vhostpath] username <conf> <write> <read> //设置用户权限
+    rabbitmqctl clear_permissions [-p vhostpath] username //删除用户权限
+    rabbitmqctl list_permissions [-p vhostpath] //列出虚拟机上的所有权限
+    rabbitmqctl list_user_permissions username //列出用户权限
+
+##### 上述参考链接：
+`http://blog.csdn.net/tianjiewang/article/details/58383062`
+
+#### Web界面管理RabbitMQ
+
+    rabbitmq-plugins enable rabbitmq_management  
+    service rabbitmq-server restart
+    打开浏览器登录：http://127.0.0.1:15672
+    登录、账号密码默认都是 guest
+    
+##### `注意`：由于账号guest具有所有的操作权限，并且又是默认账号，出于安全因素的考虑，guest用户只能通过localhost登陆使用，并建议修改guest用户的密码以及新建其他账号管理使用rabbitmq
+    https://www.cnblogs.com/mingaixin/p/4134920.html
+
