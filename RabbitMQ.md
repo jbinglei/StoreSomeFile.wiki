@@ -60,3 +60,8 @@
 ##### `注意`：由于账号guest具有所有的操作权限，并且又是默认账号，出于安全因素的考虑，guest用户只能通过localhost登陆使用，并建议修改guest用户的密码以及新建其他账号管理使用rabbitmq
     https://www.cnblogs.com/mingaixin/p/4134920.html
 
+## 4、SpringBoot集成RabbitMQ
+#### 简单使用可以参考链接：
+`https://www.cnblogs.com/boshen-hzb/p/6841982.html`
+#### 如果springboot消费端启动失败，可能是由于消息队列不存在，可参考链接：
+`http://blog.csdn.net/a286352250/article/details/53158667`
