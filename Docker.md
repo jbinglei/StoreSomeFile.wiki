@@ -3,6 +3,10 @@
 ```http
 https://docs.docker.com/engine/installation/linux/docker-ce/ubuntu/#install-docker-ce
 ```
+#### 或者参考：
+```http
+http://blog.csdn.net/change_on/article/details/76690934
+```
 
 #### Docker官网专有页面存储所有可用的镜像
 `https://hub.docker.com/`
