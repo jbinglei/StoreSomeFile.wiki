@@ -14,10 +14,12 @@ http://blog.csdn.net/change_on/article/details/76690934
 
 ## 2、使用
 |命令|作用|
-|---|---|
-|docker version|检查docker的版本|
-|使用命令行的工具来检索镜像|docker search tutorial|
-|下载镜像|docker pull learn/tutorial|
-|启动镜像并运行命令||
+|---|---|---|
+|docker version|检查docker的版本||
+|使用命令行的工具来检索镜像|docker search tutorial||
+|下载镜像|docker pull learn/tutorial||
+|启动镜像并运行命令|docker run learn/tutorial echo "hello word"||
+|在容器中安装新的程序|docker run learn/tutorial apt-get install -y ping|容器会停止，但对容器的改动不会丢失|
+|保存对容器的修改|docker ps -l获得id，docker commit id号 learn/ping|执行完docker commit后，返回新镜像的id号|
 
 http://www.docker.org.cn/book/docker/docker-run-8.html
