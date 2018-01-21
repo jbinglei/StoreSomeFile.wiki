@@ -21,5 +21,6 @@ http://blog.csdn.net/change_on/article/details/76690934
 |启动镜像并运行命令|docker run learn/tutorial echo "hello word"||
 |在容器中安装新的程序|docker run learn/tutorial apt-get install -y ping|容器会停止，但对容器的改动不会丢失|
 |保存对容器的修改|docker ps -l获得id，docker commit id号 learn/ping|执行完docker commit后，返回新镜像的id号|
-
-http://www.docker.org.cn/book/docker/docker-run-8.html
+|在新的镜像中运行ping www.google.com命令|docker run lean/ping ping www.google.com||
+|检查运行中的镜像|docker ps+参数，如-l；或者docker inspect+id||
+|把learn/ping镜像发布到docker的index网站|docker push learn/ping||
