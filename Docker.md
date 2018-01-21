@@ -24,3 +24,6 @@ http://blog.csdn.net/change_on/article/details/76690934
 |在新的镜像中运行ping www.google.com命令|docker run lean/ping ping www.google.com||
 |检查运行中的镜像|docker ps+参数，如-l；或者docker inspect+id||
 |把learn/ping镜像发布到docker的index网站|docker push learn/ping||
+
+## 3、发布自己的镜像
+#### 想要保存自己的docker镜像，又不想自己搭建docker registry，那么就可以了借用DockerHub来用。首先`docker login`登陆dockerhub，运行`docker tag 本地镜像 docker用户名/新的镜像名：版本号`，即可发布成功。
