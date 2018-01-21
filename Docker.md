@@ -13,7 +13,7 @@ http://blog.csdn.net/change_on/article/details/76690934
 ##### 在docker的镜像索引网站上面，镜像都是按照用户名/镜像名的方式来存储的。有一组比较特殊的镜像，比如ubuntu这类基础镜像，经过官方的验证，值得信任，可以直接用镜像名来检索到。
 
 ## 2、使用
-|命令|作用|
+|命令|作用|备注|
 |---|---|---|
 |docker version|检查docker的版本||
 |使用命令行的工具来检索镜像|docker search tutorial||
