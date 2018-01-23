@@ -29,3 +29,19 @@ http://blog.csdn.net/change_on/article/details/76690934
 
 ## 3、发布自己的镜像
 #### 想要保存自己的docker镜像，又不想自己搭建docker registry，那么就可以了借用DockerHub来用。首先`docker login`登陆dockerhub，运行`docker tag 本地镜像 docker用户名/新的镜像名：版本号`，即可发布成功。
+
+## 4、将服务部署到容器中
+- 使用springboot进行服务开发，并写好jar包；
+- 将jar包放到linux机器目录下，并在同目录创建Dockerfile文件，文件内容见下文；
+- `docker build -t jbinglei/dockerdemo5 .`，创建新的镜像，基于当前目录的dockerfile文件；
+- `docker run -d --name demo5 -p 8082:8081 jbinglei/dockerdemo5`，启动镜像，指定映射端口；
+- `docker logs 镜像id`，可查看镜像中输出的日志。
+
+```file
+FROM codecentric/springboot-maven3-centos
+MAINTAINER jbl
+ADD demo.jar /usr/tmp
+WORKDIR /usr/tmp
+EXPOSE 8081
+ENTRYPOINT ["java","-jar","/usr/tmp/demo.jar"]
+```
