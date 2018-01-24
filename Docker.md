@@ -45,3 +45,6 @@ WORKDIR /usr/tmp
 EXPOSE 8081
 ENTRYPOINT ["java","-jar","/usr/tmp/demo.jar"]
 ```
+
+## 5、知识
+- docker rmi 需要使用-f参数，参考：`http://blog.csdn.net/hubanbei2010/article/details/58135234`
