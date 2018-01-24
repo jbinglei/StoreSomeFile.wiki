@@ -26,6 +26,10 @@ http://blog.csdn.net/change_on/article/details/76690934
 |把learn/ping镜像发布到docker的index网站|docker push learn/ping||
 |删除容器/镜像|docker rm/rmi 容器或镜像id||
 |进入到docker容器|docker exec -it name /bin/sh <br> docker exec -it id /bin/sh||
+|查看指定容器的某个确定端口映射到宿主机的端口号| docker port id||
+|查看容器内部运行的进程|docker top id||
+|启动、停止容器|docker start\stop id||
+
 
 ## 3、发布自己的镜像
 #### 想要保存自己的docker镜像，又不想自己搭建docker registry，那么就可以了借用DockerHub来用。首先`docker login`登陆dockerhub，运行`docker tag 本地镜像 docker用户名/新的镜像名：版本号`，即可发布成功。
