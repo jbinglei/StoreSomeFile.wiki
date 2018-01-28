@@ -50,5 +50,18 @@ EXPOSE 8081
 ENTRYPOINT ["java","-jar","/usr/tmp/demo.jar"]
 ```
 
-## 5、知识
+## 5、数据管理
+#### 1、`数据卷`是一个可供容器使用的特殊目录，类似于Linux下对目录或文件进行mount操作。在容器内创建一个数据卷：`-v标记`
+```bash
+创建一个数据卷,加载主机的/src/webapp目录到容器的/opt/webapp目录
+docker run -d -P --name web -v /src/webapp:/opt/webapp training/webapp python app.py
+```
+#### 2、数据卷容器专门用于提供数据卷供其他容器挂载，如：
+```bash
+使用--volumes-from挂载dbdata容器中的数据卷
+docker run -it --volumes-from dbdata --name db1 ubuntu
+```
+
+## 6、知识
 - docker rmi 需要使用-f参数，参考：`http://blog.csdn.net/hubanbei2010/article/details/58135234`
+
