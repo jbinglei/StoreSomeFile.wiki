@@ -9,4 +9,4 @@
 ### 9、[RabbitMQ](https://github.com/jbinglei/StoreSomeFile/wiki/RabbitMQ)
 ### 10、[Docker](https://github.com/jbinglei/StoreSomeFile/wiki/Docker)
 ### 11、[Java多线程](https://github.com/jbinglei/StoreSomeFile/wiki/Java%E5%A4%9A%E7%BA%BF%E7%A8%8B)
-### 12、[Ansible](https://github.com/jbinglei/StoreSomeFile/wiki/Ansible)
+### 12、[Ansible(未完成)](https://github.com/jbinglei/StoreSomeFile/wiki/Ansible)
