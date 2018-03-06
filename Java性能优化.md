@@ -3,6 +3,7 @@
 - 从静态存储区域分配，如全局变量，static变量；
 - 在栈上创建，如函数内局部变量的存储单元，函数执行结束后这些单元被释放；
 - 在堆上分配，也叫动态内存分配，如malloc或new，free或delete，使用灵活。
+**栈的读写速度比堆快**
 
 #### Java栈
 两种与栈空间有关的异常：StackOverFlowError(请求的栈深度大于最大可用的栈深度)和OutOfMemoryError(扩展栈中没有足够的内存空间来支持栈的发展),可以使用`-XSS`参数来设置虚拟机栈的大小。
@@ -15,3 +16,4 @@
 - 避免对boolean判断（存疑，避免多余操作即可）Byte 1byte  short 2byte Char 2byte Int-4byte Long 8byte Float 4byte Double 8byte
 - 了解用静态方法代替实例方法——当方法不需要访问对象的外部
 - 合理使用final关键字
+- instanceof:判断对象是否是特定类的一个实例
