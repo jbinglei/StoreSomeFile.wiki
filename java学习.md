@@ -10,3 +10,8 @@
 |性能优化|https://github.com/jbinglei/StoreSomeFile/wiki/Java%E6%80%A7%E8%83%BD%E4%BC%98%E5%8C%96|
 
 - invoke：可以在原有的方法前后添加判断、选择或其他逻辑
+
+http://blog.csdn.net/u010429286/article/details/70052966
+http://pda158.iteye.com/blog/2170214
+https://www.baidu.com/s?wd=elasticsearch&tn=98012088_2_dg&ch=8
+
