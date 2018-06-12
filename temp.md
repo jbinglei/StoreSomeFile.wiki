@@ -10,3 +10,5 @@ https://blog.csdn.net/u010073893/article/details/52953911/
 
 #### Linux设置SFTP服务用户目录权限
 https://www.cnblogs.com/luyucheng/p/6094729.html
+
+https://www.cnblogs.com/zihanxing/articles/5665383.html
