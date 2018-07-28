@@ -1,3 +1,3 @@
 - 验证nfs挂载，上传xml文件；
 - 节点上直接下载镜像测试；
-- 研究k8s的存储。
+- 研究k8s的存储,https://v1-7.docs.kubernetes.io/docs/concepts/storage/volumes/#nfs。
